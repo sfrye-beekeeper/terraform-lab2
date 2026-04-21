@@ -3,6 +3,7 @@ module "my_resource_group" {
   version  = "0.2.2"
   name     = var.resource_group_name
   location = var.location
+  tags     = var.tags
 }
 
 module "my_virtual_network" {
@@ -13,6 +14,7 @@ module "my_virtual_network" {
   parent_id        = module.my_resource_group.resource_id
   address_space    = var.virtual_network.address_space
   enable_telemetry = true
+  tags             = var.tags
 }
 
 module "vn_subnet" {

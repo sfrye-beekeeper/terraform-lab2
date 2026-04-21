@@ -23,3 +23,6 @@ variable "vn_subnet" {
   })
 }
 
+variable "tags" {
+  type = map(string)
+}
