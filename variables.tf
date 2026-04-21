@@ -9,10 +9,16 @@ variable "resource_group_name" {
 }
 
 variable "virtual_network" {
-    description = "Configuration for the virtual network"
-    type = object({
+  description = "Configuration for the virtual network"
+  type = object({
     name          = string
     address_space = list(string)
-    })
+  })
 }
 
+variable "vn_subnet" {
+  type = object({
+    name             = string
+    address_prefixes = list(string)
+  })
+}

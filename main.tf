@@ -14,3 +14,11 @@ module "my_virtual_network" {
   address_space    = var.virtual_network.address_space
   enable_telemetry = true
 }
+
+module "vn_subnet" {
+  source           = "Azure/avm-res-network-virtualnetwork/azurerm//modules/subnet"
+  version          = "0.17.1"
+  name             = var.vn_subnet.name
+  parent_id        = module.my_virtual_network.resource_id
+  address_prefixes = var.vn_subnet.address_prefixes
+}
