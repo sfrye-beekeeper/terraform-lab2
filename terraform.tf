@@ -5,6 +5,9 @@ terraform {
       source  = "hashicorp/azurerm"
       version = "~> 4.21"
     }
+    random = {
+      source = "hashicorp/random"
+    }
   }
 }
 

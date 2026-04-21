@@ -22,3 +22,4 @@ variable "vn_subnet" {
     address_prefixes = list(string)
   })
 }
+
